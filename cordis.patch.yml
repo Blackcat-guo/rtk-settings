@@ -1,0 +1,4 @@
+# rtk-settings bundle patch: inserts the RTK page into a profile's layer stack.
+- insert:
+    - id: rtk-settings
+      name: '@local/rtk-settings'
